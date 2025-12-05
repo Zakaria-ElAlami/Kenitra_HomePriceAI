@@ -1,0 +1,49 @@
+/* style.css */
+:root {
+    --primary: #1e3a8a; /* Navy Blue */
+    --gold: #fbbf24;
+    --bg-light: #f3f4f6;
+}
+
+.stApp {
+    background-color: var(--bg-light);
+    color: #1f2937;
+}
+
+/* Sidebar Styling */
+section[data-testid="stSidebar"] {
+    background-color: #111827;
+}
+section[data-testid="stSidebar"] * {
+    color: #e5e7eb !important;
+}
+
+/* Card Styling */
+.css-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+    border-top: 5px solid var(--primary);
+}
+
+/* Headers */
+h1, h2, h3 {
+    color: var(--primary) !important;
+}
+
+/* Buttons */
+div.stButton > button {
+    background-color: var(--primary);
+    color: white;
+    border-radius: 8px;
+    padding: 0.5rem 2rem;
+    border: none;
+    transition: all 0.3s;
+}
+div.stButton > button:hover {
+    background-color: var(--gold);
+    color: black;
+    transform: translateY(-2px);
+}
